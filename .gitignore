@@ -1,0 +1,10 @@
+build/
+install/
+log/
+__pycache__/
+.pytest_cache/
+*.pt
+*.db
+runs/
+src/px4_msgs/
+gallery/
